@@ -1,0 +1,20 @@
+{
+  "name": "hiten_apicore",
+  "package": "hiten-apicore",
+  "version": "1.0.0",
+  "title": "مكتبة hiten_apicore — مكتبة apicore للغة APL للغة APL",
+  "description": "مكتبة apicore للغة APL. كلمات عربية للغة APL تلف حزمة apicore.",
+  "entry": "hiten_apicore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hiten-apicore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hiten_apicore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hiten_apicore"
+}
